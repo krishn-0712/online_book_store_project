@@ -22,9 +22,29 @@ The strongest approach for iProfit is a hybrid model:
 4. SAP-style administrator, configuration, audit, and compliance depth.
 5. Odoo/ERPNext-style implementation transparency and community-ready examples.
 
-## How to preview
+## How to preview the working website
 
-Open `portal/index.html` in a browser. No build tools are required.
+No build step is required. Use either option:
+
+1. Open `index.html` or `portal/index.html` directly in a browser.
+2. Serve the repository locally for a more realistic preview:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000/`.
+
+## Prototype features
+
+- Interactive article search by task, error, module, role, keyword, or article ID.
+- Module and article-type filters.
+- Dynamic article detail panel with steps, impact, common mistakes, troubleshooting, and related links.
+- ERP module browsing cards.
+- Business-process journeys such as Lead to Cash, Procure to Pay, Plan to Produce, and Record to Report.
+- Competitor benchmark section.
+- Mock support-ticket form that demonstrates the expected support workflow.
+- Direct links from website sections to the underlying Markdown knowledge-base documentation.
 
 ## Notes for module-wise Word documents
 
