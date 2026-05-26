@@ -1,46 +1,31 @@
-﻿# 📚 Bookstore Database Project (SQL + ER Diagram)
+﻿# iProfit ERP Knowledge Base
 
-This project demonstrates a simple bookstore database system using PostgreSQL. It includes table creation, data insertion, SQL queries, and an ER diagram.
+This repository now contains a module-wise, competitor-informed knowledge-base blueprint for iProfit ERP. It is designed to become a help portal similar to Zoho Help, with stronger role-based journeys, advanced search metadata, implementation playbooks, and support-ready article templates.
 
----
+## What is included
 
-## 📦 Files Included
+- `portal/index.html` - a self-contained static prototype of the iProfit Help Center homepage.
+- `docs/knowledge-base/README.md` - executive overview and recommended knowledge-base model.
+- `docs/knowledge-base/information-architecture.md` - navigation, taxonomy, roles, article types, and search metadata.
+- `docs/knowledge-base/competitor-benchmark.md` - benchmark of Zoho, NetSuite, SAP, Microsoft Dynamics, Odoo, ERPNext, Sage Intacct, Acumatica, Infor, and TallyPrime.
+- `docs/knowledge-base/content-model.md` - article structure, metadata schema, quality checklist, and publishing rules.
+- `docs/knowledge-base/modules/` - ready-to-expand module-wise knowledge articles for core ERP areas.
+- `docs/knowledge-base/templates/` - reusable article and Word document ingestion templates.
 
-- **ER Diagram**: Visual structure of the database.
-- **SQL Files**: 
-  - Table creation
-  - Data insertion
-  - Useful queries
-- **CSV Files**: Imported datasets
-- **Screenshots**: Proof of work from pgAdmin
+## Recommended model
 
----
+The strongest approach for iProfit is a hybrid model:
 
-## 🗄️ Database Structure
+1. Zoho-style simple module categories for fast browsing.
+2. NetSuite-style searchable support articles, best practices, and article IDs.
+3. Microsoft Learn-style role-based learning paths.
+4. SAP-style administrator, configuration, audit, and compliance depth.
+5. Odoo/ERPNext-style implementation transparency and community-ready examples.
 
-- **Books**: Stores book info (title, author, price, etc.)
-- **Customers**: Stores customer details
-- **Orders**: Tracks purchases (customer, book, quantity, amount)
+## How to preview
 
----
+Open `portal/index.html` in a browser. No build tools are required.
 
-## 🧮 Sample SQL Queries
+## Notes for module-wise Word documents
 
-- Total stock of books
-- Customers with more than 2 orders
-- Revenue generated
-- Cities with high-value orders
-
----
-
-## 📊 Tools Used
-
-- PostgreSQL (pgAdmin 4)
-- dbdiagram.io (ER diagram)
-- Excel (for data prep)
-
----
-
-## 📷 Preview
-
-![ER Diagram](ER-Diagram/ER-Diagram.png)
+The user mentioned module-wise Word documents, but no `.doc` or `.docx` attachments are currently present in this repository. Use `docs/knowledge-base/templates/word-doc-ingestion-checklist.md` to convert those documents into publishable iProfit articles when they are added.

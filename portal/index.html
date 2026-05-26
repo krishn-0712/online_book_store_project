@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iProfit ERP Help Center</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --ink: #172033;
+      --muted: #667085;
+      --line: #d9e2ef;
+      --brand: #175cd3;
+      --brand-dark: #0b3b8c;
+      --accent: #0e9384;
+      --warn: #b54708;
+      --shadow: 0 18px 45px rgba(23, 32, 51, 0.10);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .topbar {
+      background: #ffffff;
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav {
+      align-items: center;
+      display: flex;
+      gap: 24px;
+      justify-content: space-between;
+      margin: 0 auto;
+      max-width: 1180px;
+      padding: 16px 24px;
+    }
+
+    .logo {
+      align-items: center;
+      display: flex;
+      font-weight: 800;
+      gap: 10px;
+      letter-spacing: -0.03em;
+    }
+
+    .logo-mark {
+      align-items: center;
+      background: linear-gradient(135deg, var(--brand), var(--accent));
+      border-radius: 12px;
+      color: #fff;
+      display: inline-flex;
+      height: 38px;
+      justify-content: center;
+      width: 38px;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: flex-end;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .hero {
+      background:
+        radial-gradient(circle at top left, rgba(14, 147, 132, 0.24), transparent 32rem),
+        linear-gradient(135deg, #0b3b8c, #175cd3 52%, #0e9384);
+      color: #ffffff;
+      padding: 74px 24px 90px;
+    }
+
+    .hero-inner {
+      margin: 0 auto;
+      max-width: 980px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      display: inline-flex;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: 18px;
+      padding: 7px 14px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 70px);
+      letter-spacing: -0.07em;
+      line-height: 0.95;
+      margin: 0 auto 20px;
+      max-width: 860px;
+    }
+
+    .hero p {
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 19px;
+      margin: 0 auto 32px;
+      max-width: 760px;
+    }
+
+    .search-panel {
+      background: #ffffff;
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      margin: 0 auto;
+      max-width: 860px;
+      padding: 12px;
+    }
+
+    .search-row {
+      align-items: center;
+      display: flex;
+      gap: 12px;
+    }
+
+    .search-row input {
+      border: 0;
+      color: var(--ink);
+      flex: 1;
+      font-size: 17px;
+      outline: 0;
+      padding: 18px 18px;
+    }
+
+    .search-row button {
+      background: var(--brand);
+      border: 0;
+      border-radius: 16px;
+      color: #fff;
+      cursor: pointer;
+      font-weight: 800;
+      padding: 16px 22px;
+    }
+
+    .suggestions {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      font-size: 13px;
+      gap: 8px;
+      padding: 0 12px 10px;
+    }
+
+    .suggestions span {
+      background: #eef4ff;
+      border-radius: 999px;
+      color: var(--brand-dark);
+      padding: 6px 10px;
+    }
+
+    main {
+      margin: -44px auto 80px;
+      max-width: 1180px;
+      padding: 0 24px;
+    }
+
+    .grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .quick-links {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      margin-bottom: 34px;
+    }
+
+    .quick-card,
+    .module-card,
+    .panel,
+    .result-card {
+      background: var(--card);
+      border: 1px solid rgba(217, 226, 239, 0.82);
+      border-radius: 20px;
+      box-shadow: 0 8px 24px rgba(23, 32, 51, 0.05);
+      padding: 22px;
+    }
+
+    .quick-card {
+      min-height: 124px;
+    }
+
+    .quick-card strong,
+    .module-card strong {
+      display: block;
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .quick-card span,
+    .module-card p,
+    .panel p,
+    .result-card p {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .section-heading {
+      align-items: end;
+      display: flex;
+      gap: 20px;
+      justify-content: space-between;
+      margin: 38px 0 18px;
+    }
+
+    .section-heading h2 {
+      font-size: 32px;
+      letter-spacing: -0.045em;
+      margin: 0;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      margin: 0;
+      max-width: 600px;
+    }
+
+    .modules {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .module-card {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-height: 230px;
+    }
+
+    .module-top {
+      align-items: center;
+      display: flex;
+      gap: 12px;
+    }
+
+    .module-icon {
+      align-items: center;
+      background: #eef4ff;
+      border-radius: 14px;
+      color: var(--brand);
+      display: flex;
+      flex: 0 0 44px;
+      font-weight: 900;
+      height: 44px;
+      justify-content: center;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: auto;
+    }
+
+    .tag {
+      background: #f2f4f7;
+      border-radius: 999px;
+      color: #475467;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 9px;
+    }
+
+    .two-col {
+      grid-template-columns: 1.1fr 0.9fr;
+    }
+
+    .path-list {
+      display: grid;
+      gap: 12px;
+      margin: 18px 0 0;
+      padding: 0;
+    }
+
+    .path-list li {
+      align-items: center;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      display: flex;
+      gap: 12px;
+      list-style: none;
+      padding: 14px;
+    }
+
+    .step-number {
+      align-items: center;
+      background: #ecfdf3;
+      border-radius: 999px;
+      color: #027a48;
+      display: flex;
+      flex: 0 0 30px;
+      font-size: 13px;
+      font-weight: 900;
+      height: 30px;
+      justify-content: center;
+    }
+
+    .benchmark {
+      border-collapse: collapse;
+      margin-top: 16px;
+      width: 100%;
+    }
+
+    .benchmark th,
+    .benchmark td {
+      border-bottom: 1px solid var(--line);
+      padding: 13px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .benchmark th {
+      color: #344054;
+      font-size: 13px;
+      text-transform: uppercase;
+    }
+
+    .result-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .result-card {
+      display: none;
+    }
+
+    .result-card.visible {
+      display: block;
+    }
+
+    .article-id {
+      color: var(--brand);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .footer {
+      color: var(--muted);
+      margin-top: 48px;
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+      .quick-links,
+      .modules,
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+
+      .section-heading {
+        align-items: start;
+        flex-direction: column;
+      }
+
+      .nav {
+        align-items: start;
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="logo" href="#">
+        <span class="logo-mark">IP</span>
+        <span>iProfit Help Center</span>
+      </a>
+      <div class="nav-links">
+        <a href="#modules">Modules</a>
+        <a href="#roles">Role Guides</a>
+        <a href="#implementation">Implementation</a>
+        <a href="#support">Support</a>
+        <a href="#benchmark">Benchmark</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">ERP knowledge base blueprint</span>
+      <h1>Find every iProfit answer by module, role, process, or error.</h1>
+      <p>
+        A self-service help center model inspired by Zoho, NetSuite, SAP, Microsoft Dynamics,
+        Odoo, ERPNext, and TallyPrime, optimized for iProfit ERP customers and implementation teams.
+      </p>
+      <div class="search-panel" role="search">
+        <div class="search-row">
+          <input id="searchInput" type="search" placeholder="Search by task, error, report, module, or article ID">
+          <button id="searchButton" type="button">Search</button>
+        </div>
+        <div class="suggestions" aria-label="Suggested searches">
+          <span>create invoice</span>
+          <span>stock mismatch</span>
+          <span>GST setup</span>
+          <span>approval workflow</span>
+          <span>API authentication</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="grid quick-links" aria-label="Popular articles">
+      <a class="quick-card" href="../docs/knowledge-base/modules/administration-settings.md">
+        <strong>Set up company</strong>
+        <span>Organization profile, fiscal year, modules, users, and roles.</span>
+      </a>
+      <a class="quick-card" href="../docs/knowledge-base/modules/finance-accounting.md">
+        <strong>Create first invoice</strong>
+        <span>Customer billing, tax, approval, posting, and receivables impact.</span>
+      </a>
+      <a class="quick-card" href="../docs/knowledge-base/modules/inventory-warehouse.md">
+        <strong>Resolve stock mismatch</strong>
+        <span>Stock ledger, pending documents, batches, counts, and adjustments.</span>
+      </a>
+      <a class="quick-card" href="../docs/knowledge-base/modules/integrations-api.md">
+        <strong>Connect integrations</strong>
+        <span>API credentials, scopes, webhooks, logs, and error handling.</span>
+      </a>
+    </section>
+
+    <section id="search-results" class="panel">
+      <div class="section-heading" style="margin-top: 0;">
+        <div>
+          <h2>Suggested results</h2>
+          <p>Use the search box above to filter starter article recommendations.</p>
+        </div>
+      </div>
+      <div class="result-list" id="resultList">
+        <a class="result-card visible" data-search="invoice finance receivable customer billing tax IPF-FIN-AR-001" href="../docs/knowledge-base/modules/finance-accounting.md">
+          <span class="article-id">IPF-FIN-AR-001</span>
+          <strong>Create a customer invoice</strong>
+          <p>Bill a customer and post receivables, tax, and revenue.</p>
+        </a>
+        <a class="result-card visible" data-search="stock mismatch inventory warehouse adjustment count batch serial IPF-INV-STK-003" href="../docs/knowledge-base/modules/inventory-warehouse.md">
+          <span class="article-id">IPF-INV-STK-003</span>
+          <strong>Resolve stock quantity mismatch</strong>
+          <p>Find differences between physical stock and iProfit stock records.</p>
+        </a>
+        <a class="result-card visible" data-search="users roles permissions admin rbac approval workflow IPF-ADM-USR-001" href="../docs/knowledge-base/modules/administration-settings.md">
+          <span class="article-id">IPF-ADM-USR-001</span>
+          <strong>Add users and assign roles</strong>
+          <p>Invite users and apply least-privilege access by role, branch, or warehouse.</p>
+        </a>
+        <a class="result-card visible" data-search="api integration authentication webhook error token scope IPF-INT-ERR-001" href="../docs/knowledge-base/modules/integrations-api.md">
+          <span class="article-id">IPF-INT-ERR-001</span>
+          <strong>Troubleshoot integration errors</strong>
+          <p>Use API logs, request IDs, scopes, payload validation, and retries.</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="modules">
+      <div class="section-heading">
+        <div>
+          <h2>Browse by module</h2>
+          <p>Zoho-style module cards with NetSuite-style article IDs and SAP-grade admin depth.</p>
+        </div>
+      </div>
+      <div class="grid modules">
+        <a class="module-card" href="../docs/knowledge-base/modules/administration-settings.md">
+          <div class="module-top"><span class="module-icon">AD</span><strong>Administration and Settings</strong></div>
+          <p>Company setup, users, roles, workflows, numbering, audit logs, and module activation.</p>
+          <div class="tag-row"><span class="tag">P0</span><span class="tag">Security</span><span class="tag">Setup</span></div>
+        </a>
+        <a class="module-card" href="../docs/knowledge-base/modules/finance-accounting.md">
+          <div class="module-top"><span class="module-icon">FI</span><strong>Finance and Accounting</strong></div>
+          <p>Receivables, payables, journals, tax, banking, budgets, close, and financial statements.</p>
+          <div class="tag-row"><span class="tag">P0</span><span class="tag">GST/Tax</span><span class="tag">Month-end</span></div>
+        </a>
+        <a class="module-card" href="../docs/knowledge-base/modules/inventory-warehouse.md">
+          <div class="module-top"><span class="module-icon">IN</span><strong>Inventory and Warehouse</strong></div>
+          <p>Items, warehouses, batches, serials, stock counts, transfers, fulfillment, and valuation.</p>
+          <div class="tag-row"><span class="tag">P0</span><span class="tag">Stock</span><span class="tag">Warehouse</span></div>
+        </a>
+        <a class="module-card" href="../docs/knowledge-base/modules/sales-crm.md">
+          <div class="module-top"><span class="module-icon">SA</span><strong>Sales and CRM</strong></div>
+          <p>Leads, opportunities, quotations, sales orders, pricing, credit checks, and collections.</p>
+          <div class="tag-row"><span class="tag">Lead to Cash</span><span class="tag">Customers</span></div>
+        </a>
+        <a class="module-card" href="../docs/knowledge-base/modules/purchase-procurement.md">
+          <div class="module-top"><span class="module-icon">PU</span><strong>Purchase and Procurement</strong></div>
+          <p>Vendors, purchase requests, POs, GRNs, vendor bills, landed cost, and three-way match.</p>
+          <div class="tag-row"><span class="tag">Procure to Pay</span><span class="tag">Vendors</span></div>
+        </a>
+        <a class="module-card" href="../docs/knowledge-base/modules/manufacturing-production.md">
+          <div class="module-top"><span class="module-icon">MF</span><strong>Manufacturing and Production</strong></div>
+          <p>BOM, routing, work centers, production orders, WIP, finished goods, scrap, and costing.</p>
+          <div class="tag-row"><span class="tag">Plan to Produce</span><span class="tag">BOM</span></div>
+        </a>
+        <a class="module-card" href="../docs/knowledge-base/modules/hr-payroll.md">
+          <div class="module-top"><span class="module-icon">HR</span><strong>HR and Payroll</strong></div>
+          <p>Employees, attendance, leave, salary structures, payroll processing, and payslips.</p>
+          <div class="tag-row"><span class="tag">Hire to Pay</span><span class="tag">Payroll</span></div>
+        </a>
+        <a class="module-card" href="../docs/knowledge-base/modules/projects-services.md">
+          <div class="module-top"><span class="module-icon">PR</span><strong>Projects and Services</strong></div>
+          <p>Projects, milestones, tasks, timesheets, expenses, service contracts, and billing.</p>
+          <div class="tag-row"><span class="tag">Project to Invoice</span><span class="tag">Services</span></div>
+        </a>
+        <a class="module-card" href="../docs/knowledge-base/modules/reports-analytics.md">
+          <div class="module-top"><span class="module-icon">RA</span><strong>Reports and Analytics</strong></div>
+          <p>Dashboards, financial reports, stock reports, scheduled reports, KPIs, and drilldowns.</p>
+          <div class="tag-row"><span class="tag">KPIs</span><span class="tag">Dashboards</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section id="roles" class="grid two-col">
+      <div class="panel">
+        <div class="section-heading" style="margin-top: 0;">
+          <div>
+            <h2>Role-based journeys</h2>
+            <p>Microsoft Learn-style paths help each user learn only what they need.</p>
+          </div>
+        </div>
+        <ul class="path-list">
+          <li><span class="step-number">1</span><span>Business owner: dashboards, approvals, cash flow, profitability.</span></li>
+          <li><span class="step-number">2</span><span>Finance user: invoices, bills, journals, bank reconciliation, close.</span></li>
+          <li><span class="step-number">3</span><span>Warehouse user: receipts, transfers, stock counts, pick-pack-ship.</span></li>
+          <li><span class="step-number">4</span><span>System administrator: roles, workflows, security, integrations, audit.</span></li>
+        </ul>
+      </div>
+      <div id="implementation" class="panel">
+        <div class="section-heading" style="margin-top: 0;">
+          <div>
+            <h2>Implementation hub</h2>
+            <p>Partner-ready content for discovery, migration, UAT, training, and go-live.</p>
+          </div>
+        </div>
+        <ul class="path-list">
+          <li><span class="step-number">A</span><span>Company setup and module activation checklist.</span></li>
+          <li><span class="step-number">B</span><span>Master data and opening balance migration plan.</span></li>
+          <li><span class="step-number">C</span><span>Role design, approval matrix, and security review.</span></li>
+          <li><span class="step-number">D</span><span>UAT scripts and go-live readiness checklist.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="benchmark" class="panel">
+      <div class="section-heading" style="margin-top: 0;">
+        <div>
+          <h2>Best-of-competitors benchmark</h2>
+          <p>The recommended iProfit model blends the strongest parts of top ERP help centers.</p>
+        </div>
+      </div>
+      <table class="benchmark">
+        <thead>
+          <tr>
+            <th>Source</th>
+            <th>Best pattern</th>
+            <th>iProfit advantage</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Zoho</td>
+            <td>Simple module browsing and short task help.</td>
+            <td>Add role paths, support-ready troubleshooting, and deeper admin references.</td>
+          </tr>
+          <tr>
+            <td>NetSuite</td>
+            <td>Searchable support articles, article IDs, videos, and best practices.</td>
+            <td>Use the same retrieval strength with easier SMB and mid-market language.</td>
+          </tr>
+          <tr>
+            <td>SAP</td>
+            <td>Deep administrator, compliance, and versioned documentation.</td>
+            <td>Provide enterprise depth without hiding the quick-start workflow.</td>
+          </tr>
+          <tr>
+            <td>Microsoft Dynamics</td>
+            <td>Role-based learning paths and training modules.</td>
+            <td>Connect learning paths directly to iProfit transactions and support articles.</td>
+          </tr>
+          <tr>
+            <td>Odoo and ERPNext</td>
+            <td>Practical workflows, examples, and developer clarity.</td>
+            <td>Pair practical content with governed publishing and enterprise metadata.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="support" class="panel">
+      <div class="section-heading" style="margin-top: 0;">
+        <div>
+          <h2>Support-ready by design</h2>
+          <p>Every article should include article ID, module, roles, version, prerequisites, steps, common mistakes, troubleshooting, and related links.</p>
+        </div>
+      </div>
+      <div class="grid quick-links" style="margin-bottom: 0;">
+        <a class="quick-card" href="../docs/knowledge-base/content-model.md">
+          <strong>Content model</strong>
+          <span>Metadata, article IDs, structure, and publishing checklist.</span>
+        </a>
+        <a class="quick-card" href="../docs/knowledge-base/information-architecture.md">
+          <strong>Information architecture</strong>
+          <span>Navigation, taxonomy, roles, search, and URLs.</span>
+        </a>
+        <a class="quick-card" href="../docs/knowledge-base/templates/article-template.md">
+          <strong>Article template</strong>
+          <span>Reusable format for all module-wise iProfit articles.</span>
+        </a>
+        <a class="quick-card" href="../docs/knowledge-base/templates/word-doc-ingestion-checklist.md">
+          <strong>Word document ingestion</strong>
+          <span>Convert module-wise Word files into publishable articles.</span>
+        </a>
+      </div>
+    </section>
+
+    <p class="footer">iProfit ERP Knowledge Base prototype. Static preview; connect to CMS/search when product content and screenshots are available.</p>
+  </main>
+
+  <script>
+    const input = document.getElementById('searchInput');
+    const button = document.getElementById('searchButton');
+    const results = Array.from(document.querySelectorAll('.result-card'));
+
+    function applySearch() {
+      const query = input.value.trim().toLowerCase();
+
+      results.forEach((result) => {
+        const text = result.textContent.toLowerCase() + ' ' + result.dataset.search.toLowerCase();
+        result.classList.toggle('visible', query === '' || text.includes(query));
+      });
+    }
+
+    button.addEventListener('click', applySearch);
+    input.addEventListener('input', applySearch);
+  </script>
+</body>
+</html>
