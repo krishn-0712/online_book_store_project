@@ -1,4 +1,4 @@
-﻿# iProfit ERP Knowledge Base
+# iProfit ERP Knowledge Base
 
 This repository now contains a module-wise, competitor-informed knowledge-base blueprint for iProfit ERP. It is designed to become a help portal similar to Zoho Help, with stronger role-based journeys, advanced search metadata, implementation playbooks, and support-ready article templates.
 
