@@ -1,7 +1,7 @@
 # Reports and Analytics
 
-**Article ID range:** `IPF-RPT-*`  
-**Primary roles:** Business Owner, Finance Manager, Department Manager, Analyst  
+**Article ID range:** `IPF-RPT-*`
+**Primary roles:** Business Owner, Finance Manager, Department Manager, Analyst
 **Recommended priority:** P1
 
 ## Overview

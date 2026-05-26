@@ -1,7 +1,7 @@
 # Purchase and Procurement
 
-**Article ID range:** `IPF-PUR-*`  
-**Primary roles:** Purchase Manager, Procurement User, Finance User, Warehouse User  
+**Article ID range:** `IPF-PUR-*`
+**Primary roles:** Purchase Manager, Procurement User, Finance User, Warehouse User
 **Recommended priority:** P1
 
 ## Overview

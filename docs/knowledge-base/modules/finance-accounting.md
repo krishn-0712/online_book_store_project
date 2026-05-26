@@ -1,7 +1,7 @@
 # Finance and Accounting
 
-**Article ID range:** `IPF-FIN-*`  
-**Primary roles:** Finance User, Finance Manager, Business Owner, Auditor  
+**Article ID range:** `IPF-FIN-*`
+**Primary roles:** Finance User, Finance Manager, Business Owner, Auditor
 **Recommended priority:** P0
 
 ## Overview

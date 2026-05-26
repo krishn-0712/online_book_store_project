@@ -1,7 +1,7 @@
 # Sales and CRM
 
-**Article ID range:** `IPF-SAL-*`  
-**Primary roles:** Sales User, Sales Manager, Finance User, Business Owner  
+**Article ID range:** `IPF-SAL-*`
+**Primary roles:** Sales User, Sales Manager, Finance User, Business Owner
 **Recommended priority:** P1
 
 ## Overview

@@ -1,7 +1,7 @@
 # Inventory and Warehouse
 
-**Article ID range:** `IPF-INV-*`  
-**Primary roles:** Warehouse User, Inventory Manager, Sales User, Purchase User, Finance User  
+**Article ID range:** `IPF-INV-*`
+**Primary roles:** Warehouse User, Inventory Manager, Sales User, Purchase User, Finance User
 **Recommended priority:** P0
 
 ## Overview

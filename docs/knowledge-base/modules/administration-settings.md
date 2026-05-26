@@ -1,7 +1,7 @@
 # Administration and Settings
 
-**Article ID range:** `IPF-ADM-*`  
-**Primary roles:** System Administrator, Implementation Consultant, Business Owner  
+**Article ID range:** `IPF-ADM-*`
+**Primary roles:** System Administrator, Implementation Consultant, Business Owner
 **Recommended priority:** P0
 
 ## Overview

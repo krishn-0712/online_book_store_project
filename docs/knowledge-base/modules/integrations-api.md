@@ -1,7 +1,7 @@
 # Integrations and API
 
-**Article ID range:** `IPF-INT-*`  
-**Primary roles:** System Administrator, Developer, Implementation Consultant, Integration Partner  
+**Article ID range:** `IPF-INT-*`
+**Primary roles:** System Administrator, Developer, Implementation Consultant, Integration Partner
 **Recommended priority:** P2
 
 ## Overview

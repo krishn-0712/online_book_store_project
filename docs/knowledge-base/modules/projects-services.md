@@ -1,7 +1,7 @@
 # Projects and Services
 
-**Article ID range:** `IPF-PRJ-*`  
-**Primary roles:** Project Manager, Service Manager, Consultant, Finance User, Business Owner  
+**Article ID range:** `IPF-PRJ-*`
+**Primary roles:** Project Manager, Service Manager, Consultant, Finance User, Business Owner
 **Recommended priority:** P2
 
 ## Overview

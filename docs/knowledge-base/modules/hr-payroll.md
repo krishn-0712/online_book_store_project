@@ -1,7 +1,7 @@
 # HR and Payroll
 
-**Article ID range:** `IPF-HR-*`  
-**Primary roles:** HR User, Payroll User, Finance User, Business Owner  
+**Article ID range:** `IPF-HR-*`
+**Primary roles:** HR User, Payroll User, Finance User, Business Owner
 **Recommended priority:** P2
 
 ## Overview

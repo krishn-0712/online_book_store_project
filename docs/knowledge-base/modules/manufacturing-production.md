@@ -1,7 +1,7 @@
 # Manufacturing and Production
 
-**Article ID range:** `IPF-MFG-*`  
-**Primary roles:** Production Planner, Shop Floor User, Inventory Manager, Finance User  
+**Article ID range:** `IPF-MFG-*`
+**Primary roles:** Production Planner, Shop Floor User, Inventory Manager, Finance User
 **Recommended priority:** P2
 
 ## Overview
